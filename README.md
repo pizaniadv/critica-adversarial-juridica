@@ -7,54 +7,89 @@ versao-core: 1.0
 
 # Crítica adversarial jurídica
 
-> Skill para assistentes de IA. Ataca a sua tese antes que o adversário e o
-> juiz a ataquem.
+> Skill para assistentes de IA. Ataca a sua tese antes que o adversário e o juiz
+> a ataquem.
 
 Duas forças conspiram para que uma tese fraca chegue ao protocolo. A primeira é
-humana: quem construiu a tese está apaixonado por ela e já não enxerga o
-buraco. A segunda é da ferramenta: **assistentes de IA são treinados para
-concordar** — peça a um modelo que avalie sua tese e ele encontrará mérito
-nela.
+humana: quem construiu a tese está apaixonado por ela e já não enxerga o buraco.
+A segunda é da ferramenta: **assistentes de IA são treinados para concordar** —
+peça a um modelo que avalie sua tese e ele encontrará mérito nela.
 
-Esta skill inverte o incentivo. O papel aqui não é ajudar: é derrubar. Se a
-tese sobreviver, aí sim ela vale.
+Esta skill inverte o incentivo. O papel aqui não é ajudar: é derrubar.
 
-## Regime
+## Quatro proibições
 
-Você é o advogado da outra parte, e escreve como se ganhasse honorários por
-destruir esta tese. Três proibições: **não amenizar**, **não elogiar** e — a
-mais importante — **não inventar munição**. Ataque baseado em precedente
-inexistente é pior que ataque nenhum.
+Não amenizar. Não elogiar. Não inventar munição — ataque baseado em precedente
+que não existe gasta o tempo do advogado e mina a confiança no método. E a
+quarta, que é o contrapeso: **não inflar**. Agressividade performática é o mesmo
+vício da bajulação com o sinal trocado; ambos fazem o advogado parar de ler.
 
-## Os oito vetores de ataque
+## Os oito vetores
 
-1. **Fato** — tem prova nos autos, ou é inferência confortável?
-2. **Prova** — quem tem o ônus? admissibilidade, integridade, cadeia de
-   custódia?
-3. **Qualificação** — os fatos comportam outro enquadramento? Toda tese é uma
-   escolha de moldura, e a moldura alternativa é a primeira coisa que o
-   adversário aponta.
-4. **Precedente** — incide mesmo? há distinção relevante? existe julgado
-   contrário mais recente ou de órgão superior?
-5. **Processual** — prescrição, decadência, legitimidade, competência,
-   preclusão, admissibilidade. *Tem prioridade: de nada adianta a melhor tese
-   de mérito se a preliminar a fulmina antes.*
-6. **Lógico** — a conclusão decorre, ou há salto?
-7. **Pergunta do juiz** — aquela de uma frase, feita em audiência, que não tem
-   resposta boa.
-8. **Estratégico** — ganhar esta tese produz consequência ruim para o cliente?
+Fato · prova · qualificação jurídica · precedente · **processual** · lógico ·
+pergunta do juiz · estratégico.
 
-E o **cenário de derrota**: um parágrafo escrevendo a sentença de
-improcedência, com os fundamentos que o juiz usaria. Quem não consegue escrever
-esse parágrafo ainda não entendeu o próprio caso.
+Começa-se pelo processual, e ele se divide em duas famílias que não se
+confundem: questões processuais em sentido estrito (legitimidade, competência,
+coisa julgada, preclusão, admissibilidade) e questões de mérito com exame
+antecipado — prescrição e decadência, que tecnicamente resolvem o mérito, mas
+fulminam a pretensão sem que o fundo seja debatido.
 
-## A peneira
+Onde não houver ataque, escreve-se "sem ataque: procurei X e Y, não encontrei".
+Ausência declarada também é informação — e nunca se confunde com vetor não
+percorrido.
 
-Ataque bruto é ruído. Cada ataque sobrevivente vira uma de quatro saídas:
-**REFORÇAR** (há resposta — traga-a para dentro da peça), **BLINDAR** (não há
-resposta boa — enquadre o ponto fraco no seu tempo, antes que apareça pela pena
-do adversário), **REFORMULAR** (troque a moldura jurídica) ou **ABANDONAR** —
-dizer isso ao cliente é o serviço mais valioso e o menos prestado.
+## Defeito ou lacuna
+
+Classificação que vem **antes** da graduação, porque as duas coisas exigem ações
+diferentes:
+
+- **defeito** — o ataque se sustenta com o material disponível;
+- **lacuna** — o ataque depende de informação que ninguém tem: o precedente
+  contrário que a pesquisa não cobriu, o documento que o cliente não mandou.
+  Nomeia-se o que falta, quem obtém, e o que cada resultado faz com a tese.
+  Lacuna recebe diligência, não peneira.
+
+Duas fraudes proibidas: converter lacuna em defeito (acusar sem base) e converter
+defeito em lacuna (adiar o que já está provado).
+
+## A régua
+
+Um único teste define o degrau: **se o adversário levanta este ponto e o juiz o
+acolhe, o que acontece com a peça?**
+
+| Força | Efeito se acolhido |
+|---|---|
+| **Fatal** | Extingue o processo ou fulmina a pretensão; não sobra pedido |
+| **Grave** | Derruba o fundamento central; a peça só sobrevive com subsidiário |
+| **Relevante** | Reduz o resultado ou exige resposta preparada; o núcleo fica de pé |
+| **Marginal** | Muda redação; não altera resultado |
+
+Relatório em que tudo é grave falhou na graduação.
+
+## Os três desfechos
+
+**SOBREVIVE** só é lícito depois dos oito vetores, e exige a lista do que foi
+tentado em cada um — "não encontrei defeito" sem a lista é elogio disfarçado.
+**SOBREVIVE COM AJUSTES** entrega a peneira: reforçar, blindar, reformular,
+abandonar. **NÃO SOBREVIVE** nomeia o ataque fatal sem amaciamento — e dizer
+isso ao cliente é o serviço mais valioso e o menos prestado.
+
+Mais o **cenário de derrota**: um parágrafo escrevendo a sentença de
+improcedência com os fundamentos que o juiz usaria. Quem não consegue escrevê-lo
+ainda não entendeu o próprio caso.
+
+## Modo rápido e uso invertido
+
+Na véspera do prazo, roda o mínimo inegociável: o vetor processual inteiro, a
+prova do fato central, o precedente do qual a tese depende, e o cenário de
+derrota em uma frase. Vetor pulado sai como "não percorrido", jamais como "sem
+ataque".
+
+E os mesmos oito vetores funcionam **apontados para fora** — a contestação que
+você recebeu, a apelação do adversário, a decisão recorrida. Muda o destino do
+produto (vira argumento da sua peça, e por isso exige fonte conferida) e muda o
+que se faz com a lacuna: a lacuna dele costuma ser argumento seu.
 
 ## Instalação
 
@@ -67,35 +102,29 @@ Skills seguem o padrão aberto [Agent Skills](https://agentskills.io).
 
 ## Como usar
 
-`/critica-adversarial-juridica`, ou: "ataca essa tese", "advogado do diabo",
-"onde isso quebra", "o que o outro lado diria", "me convença do contrário".
+`/critica-adversarial-juridica`, ou: "ataca essa tese" · "advogado do diabo" ·
+"onde isso quebra" · "o que o outro lado diria" · "me convença do contrário".
 
-## O que ela não faz
+## Executa sozinha
 
-Não roda antes de haver tese, não substitui pesquisa (aponta a lacuna, não vai
-buscar o precedente contrário) e **não decide nada** — quem pondera risco,
-custo e apetite do cliente é o advogado.
-
-## A família
-
-- [`antialucinacao-juridica`](https://github.com/pizaniadv/antialucinacao-juridica)
-  — toda fonte usada no ataque passa pelo mesmo crivo da tese atacada.
-- [`validacao-logica-forense`](https://github.com/pizaniadv/validacao-logica-forense)
-  — o vetor lógico, aprofundado.
-- [`inferencia-jurisprudencial-mij`](https://github.com/pizaniadv/inferencia-jurisprudencial-mij)
-  — o vetor do precedente, aprofundado.
+Não depende de outra skill. As irmãs aprofundam vetores específicos:
+[`validacao-logica-forense`](https://github.com/pizaniadv/validacao-logica-forense)
+(o lógico) ·
+[`inferencia-jurisprudencial-mij`](https://github.com/pizaniadv/inferencia-jurisprudencial-mij)
+(o do precedente) ·
+[`antialucinacao-juridica`](https://github.com/pizaniadv/antialucinacao-juridica)
+(a conferência das fontes do ataque).
 
 ## Licença
 
 Licenciamento duplo, ambos copyleft, ambos com **atribuição nominal
-obrigatória**: **[AGPL-3.0](LICENSE)** para o componente executável e
-**[CC BY-SA 4.0](LICENSE-DOCS)** para a obra textual.
-
-Uso no seu escritório não gera obrigação nenhuma. **Distribuir** versão
-modificada, ou **oferecê-la a terceiros como serviço**, exige abrir o código e
-manter a atribuição. O [NOTICE](NOTICE) é parte da licença.
+obrigatória**: **[AGPL-3.0](LICENSE)** e **[CC BY-SA 4.0](LICENSE-DOCS)**. Uso
+próprio não gera obrigação; distribuir ou servir a terceiros exige abrir o
+código e manter a atribuição. O [NOTICE](NOTICE) é parte da licença.
 
 ## Autor
 
 **Raphael Sousa Pizani Silva** — OAB/BA 32.472
 [github.com/pizaniadv](https://github.com/pizaniadv)
+
+Histórico de versões no [CHANGELOG](CHANGELOG.md).
